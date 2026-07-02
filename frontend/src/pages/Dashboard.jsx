@@ -171,7 +171,7 @@ export default function Dashboard() {
       { icon: Settings, label: "Platform Settings", desc: "AI configuration & system controls", to: "/dashboard/settings", color: "text-accent" },
     ];
     if (role === "Recruiter") return [
-      { icon: Briefcase, label: "View Job List", desc: "See all posted positions", to: "/dashboard/jobs", color: "text-secondary" },
+      { icon: PlusCircle, label: "Create Job", desc: "Post a new job with AI skill extraction", to: "/dashboard/jobs", color: "text-secondary" },
       { icon: Search, label: "Analyse Candidates", desc: "Run semantic AI matching", to: "/dashboard/candidates", color: "text-accent" },
       { icon: FileDown, label: "Export Shortlist", desc: "Download CSV / JSON reports", to: "/dashboard/jobs", color: "text-success" },
       { icon: TrendingUp, label: "View Rankings", desc: "Explore AI-ranked candidate results", to: "/dashboard/jobs", color: "text-warning" },
@@ -180,6 +180,7 @@ export default function Dashboard() {
     return [
       { icon: Search, label: "Browse Candidates", desc: "View the full candidate pool", to: "/dashboard/candidates", color: "text-secondary" },
       { icon: Briefcase, label: "View Job List", desc: "See all posted positions", to: "/dashboard/jobs", color: "text-accent" },
+      { icon: FileDown, label: "Export Shortlist", desc: "Download CSV / JSON reports", to: "/dashboard/jobs", color: "text-success" },
     ];
   }, [role]);
 

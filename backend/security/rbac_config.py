@@ -86,6 +86,10 @@ ROLE_PERMISSIONS = {
 
         # Analytics (read-only)
         P.VIEW_ANALYTICS,
+
+        # Export capabilities
+        P.EXPORT_DATA,
+        P.EXPORT_CSV,
     ],
 }
 

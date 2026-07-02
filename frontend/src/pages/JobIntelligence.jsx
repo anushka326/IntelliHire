@@ -222,8 +222,13 @@ export default function JobIntelligence() {
       } else if (status.status === "pending" || status.status === "in_progress") {
         setPollingJobId(jobId);
       } else {
-        await jobService.matchCandidates(jobId);
-        setPollingJobId(jobId);
+        if (role !== "Viewer") {
+          await jobService.matchCandidates(jobId);
+          setPollingJobId(jobId);
+        } else {
+          setMatchingLoading(false);
+          setMatches([]);
+        }
       }
     } catch (err) {
       console.error("Failed to load matches", err);
@@ -382,7 +387,7 @@ export default function JobIntelligence() {
           <h1 className="text-3xl font-extrabold text-white tracking-tight">Job Intelligence & Semantic Matcher</h1>
           <p className="text-text-secondary mt-1">Configure role requirements, dynamically extract skills, and run vector search queries.</p>
         </div>
-        {role === "Admin" && (
+        {(role === "Admin" || role === "Recruiter") && (
           <Button
             onClick={() => setShowAddForm(!showAddForm)}
             className="flex items-center gap-1.5 shrink-0"
@@ -395,7 +400,7 @@ export default function JobIntelligence() {
 
       {/* Slide-out Form Overlay */}
       <AnimatePresence>
-        {role === "Admin" && showAddForm && (
+        {(role === "Admin" || role === "Recruiter") && showAddForm && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
@@ -989,7 +994,11 @@ export default function JobIntelligence() {
                   <div className="text-center py-12 text-text-secondary">
                     <FileText className="h-12 w-12 text-text-secondary/60 mx-auto mb-3" aria-hidden="true" />
                     <p className="font-semibold text-white text-sm">No candidate matches found</p>
-                    <p className="text-xs mt-1">Review the job parameters and ensure candidate ingestion index is built.</p>
+                    <p className="text-xs mt-1">
+                      {role === "Viewer"
+                        ? "Matching has not been started for this job. Contact a recruiter or admin to run semantic matching."
+                        : "Review the job parameters and ensure candidate ingestion index is built."}
+                    </p>
                   </div>
                 )}
               </GlassPanel>
