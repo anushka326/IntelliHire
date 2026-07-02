@@ -1,0 +1,7 @@
+{
+  "devops": ["docker", "kubernetes", "terraform", "jenkins", "ansible", "ci/cd", "ci-cd"],
+  "frontend": ["react", "vue", "angular", "javascript", "typescript", "css", "html"],
+  "backend": ["python", "django", "fastapi", "flask", "java", "spring", "node", "go", "golang"],
+  "data science": ["python", "machine learning", "pandas", "numpy", "tensorflow", "pytorch", "scikit-learn", "sql"],
+  "cloud": ["aws", "azure", "gcp", "docker", "kubernetes"]
+}

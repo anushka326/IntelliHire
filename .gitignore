@@ -1,0 +1,70 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Large files and archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Node modules and build output
+node_modules/
+dist/
+build/
+.oxlintrc.json
+
+# Environment variables & secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Submission artifacts
+submission.csv
+submission_metadata.yaml
+
+# Databases & index files
+*.sqlite
+*.sqlite3
+*.db
+*.index
+*.index.bak
+*.json.bak
+backend/data/candidates.index
+backend/data/candidates.index.bak
+backend/data/candidate_ids.json
+backend/data/candidate_ids.json.bak
+backend/data/local_db.sqlite
+backend/data/perf_benchmarks.log
+
+# Large dataset files
+*.jsonl
+backend/Dataset/[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl
+
