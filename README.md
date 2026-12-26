@@ -99,3 +99,11 @@ cd frontend
 npm run dev
 ```
 Open `http://localhost:5173` in your browser. Register an account, log in, create a job, review matched profiles, and view custom AI-generated summaries and interview questions!
+
+---
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+Canonical repository: [anushka326/IntelliHire](https://github.com/anushka326/IntelliHire). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
